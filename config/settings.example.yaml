@@ -1,0 +1,31 @@
+project:
+  name: myntra_reconciliation
+  environment: development
+  timezone: Asia/Kolkata
+
+database:
+  port: 5432
+  host: localhost
+  database: recon
+  schema: myntra
+  user: postgres
+  password: ""
+
+reporting:
+  platform: myntra
+  report_month: "2026-10"
+  historical_months:
+    - "2026-08"
+    - "2026-09"
+    - "2026-10"
+
+paths:
+  logs: logs
+  project_root: .
+  reports: reports
+  raw_data: data/raw
+  processed_data: data/processed
+  reference_data: data/reference
+
+logging:
+  level: INFO
