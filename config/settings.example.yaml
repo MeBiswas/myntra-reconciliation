@@ -6,9 +6,9 @@ project:
 database:
   port: 5432
   host: localhost
-  database: recon
   schema: myntra
-  user: postgres
+  database: recon
+  user: myntra_recon
   password: ""
 
 reporting:
